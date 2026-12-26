@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12eed60597f4550fb6ed8e577c73ef18, type: 3}
+  m_Name: Burn
+  m_EditorClassIdentifier: 
+  id: 6
+  title: "\u7559\u5F71\u7EB8"
+  description: "\u8F7B\u51FB\u5728\u9996\u4E2A\u76EE\u6807\u811A\u4E0B\u7559\u5F71\u3002\n\u534A\u79D2\u540E\u65A9\u5370\u5185\u6700\u8FD1\u4E00\u4EBA
+    24 \u70B9\u3002\n\u65E7\u5370\u672A\u65A9\u65F6\u4E0D\u518D\u7559\u5F71\u3002"

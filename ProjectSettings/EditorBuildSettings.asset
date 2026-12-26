@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Game/Scenes/EmberDemo.unity
+    guid: 815eb32abfae8fd4cbc478bc0b850e53
+  - enabled: 1
+    path: Assets/_Game/Scenes/EmberFinal.unity
+    guid: 567508801153ba24598260375ecf80c2
+  - enabled: 1
+    path: Assets/_Game/Scenes/EmberRun.unity
+    guid: c7cc52a1c3728894e8269899f8c9afad
+  - enabled: 1
+    path: Assets/_Game/Scenes/CombatTest.unity
+    guid: 02fbde0a3d730404086644bc6308eda5
+  - enabled: 1
+    path: Assets/_Game/Scenes/CombatLab.unity
+    guid: f27fc0d87e545af4297818f8cf0cc3da
+  - enabled: 1
+    path: Assets/_Game/Scenes/ArenaTest.unity
+    guid: d078c08170f2d0d4398675e1e76985fc
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0
